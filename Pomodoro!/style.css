@@ -1,0 +1,117 @@
+body{
+    margin: 0;
+    padding : 0;
+    font-family: 'segoe UI', 'sans-serif';
+    background: linear-gradient(to right ,  rgb(36, 37, 79), rgb(26, 94, 150), rgb(91, 236, 239));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color : rgb(154, 235, 255);
+}
+
+.app{
+    text-align: center;
+
+}
+
+.timer{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+}
+
+.time{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.session-counter{
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.top-controls{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+    align-items: center;
+}
+
+.music-control button{
+    margin-top:10px;
+}
+
+.icon{
+    font-size: 32px;
+    cursor: pointer;
+    margin: 10px;
+    transition: color 0.5s ease;
+
+}
+
+.icon:hover{
+    color:whitesmoke ;
+}
+
+.buttons{
+    background-color: transparent ;
+    font-size: medium;
+    color: white;
+    border: 2px solid white;
+    border-radius: 8px;
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.buttons:hover{
+    background-color: white;
+    color: black;
+}
+
+.progress-ring_circle{
+    stroke-dasharray: 565.48;
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset 1s linear;
+    transform: rotate(-90deg);
+    transform-origin: 50% 50%;
+}
+
+
+body.light{
+    background: linear-gradient(to right, rgb(200, 254, 255), rgb(94, 151, 226));
+    color: #333;
+
+}
+
+body.light.time,
+body.light.session-counter{
+
+    color: #333;
+}
+
+body.light button{
+    background-color: black;
+    color: #333;
+}
+
+body.light.icon{
+    color: #333;
+}
+
+
+body.light.icon:hover{
+    color: rgb(22, 22, 62);
+
+}
+
